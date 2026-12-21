@@ -3,11 +3,11 @@
 # ☁️ Workspace Provisioning Engine
 **Declarative Identity & Access Management (IAM) Automation for Google Workspace**
 
-[![CI](https://github.com/ongunakaycom/workspace-provisioning-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/ongunakaycom/workspace-provisioning-demo/actions/workflows/ci.yml)
+[![CI](https://github.com/ongunakaycom/google-workspace-provisioning/actions/workflows/ci.yml/badge.svg)](https://github.com/ongunakaycom/google-workspace-provisioning/actions/workflows/ci.yml)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%20%7C%203.12-3776AB?logo=python&logoColor=white)](https://www.python.org)
 [![Google Workspace](https://img.shields.io/badge/Google_Workspace-Admin_SDK-4285F4?logo=google&logoColor=white)](https://developers.google.com/admin-sdk)
-[![Docker Image](https://img.shields.io/badge/GHCR-Published-blue?logo=docker)](https://github.com/ongunakaycom/workspace-provisioning-demo/pkgs/container/workspace-provisioning-demo)
-[![GHCR Published](https://img.shields.io/badge/GHCR-Published-blue?logo=docker)](https://github.com/ongunakaycom/workspace-provisioning-demo/pkgs/container/workspace-provisioning-demo)
+[![Docker Image](https://img.shields.io/badge/GHCR-Published-blue?logo=docker)](https://github.com/ongunakaycom/google-workspace-provisioning/pkgs/container/google-workspace-provisioning)
+[![GHCR Published](https://img.shields.io/badge/GHCR-Published-blue?logo=docker)](https://github.com/ongunakaycom/google-workspace-provisioning/pkgs/container/google-workspace-provisioning)
 [![ADR](https://img.shields.io/badge/Architecture_Decisions-Read_Here-blueviolet?style=flat-square)](./docs/decisions.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
@@ -111,12 +111,12 @@ This project is continuously built and published to the GitHub Container Registr
 
 ```bash
 # Pull the hardened, non-root image
-docker pull ghcr.io/ongunakaycom/workspace-provisioning-demo:latest
+docker pull ghcr.io/ongunakaycom/google-workspace-provisioning:latest
 
 # Run the dry-run via container
 docker run --rm \
   -v $(pwd)/data:/app/data \
-  ghcr.io/ongunakaycom/workspace-provisioning-demo:latest \
+  ghcr.io/ongunakaycom/google-workspace-provisioning:latest \
   --input data/new_hires.example.csv --snapshot data/snapshot.example.json
 ```
 
