@@ -1,4 +1,4 @@
-<div align="center">
+<div>
 
 # ☁️ Workspace Provisioning Engine
 **Declarative Identity & Access Management (IAM) Automation for Google Workspace**
@@ -149,7 +149,7 @@ The public site is served from `docs/` at **https://ongunakaycom.github.io/googl
 
 ## 👤 Author
 
-<div align="center">
+<div>
 
 **Ongun Akay** — Cloud Engineer  
 *Google Cloud · AI/LLM · GKE & Cloud Run*
