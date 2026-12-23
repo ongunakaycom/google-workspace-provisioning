@@ -100,3 +100,19 @@ Before concluding an editing session or opening a PR:
 2. **Run the CLI dry-run** on `data/new_hires.example.csv` + `data/snapshot.example.json` and confirm expected output (11 actions; Ada Lovelace emits 0 actions; exit code `0`).
 3. **Check Cross-Layer Sync**: If behavior or CLI usage changed, verify `README.md`, `docs/index.html`, `docs/llms.txt`, and `apps_script/` remain consistent.
 4. **Conventional Commits**: Format commit messages using Conventional Commits matching repository history (`feat(provisioner): ...`, `fix(cli): ...`, `docs: ...`, `feat(ci): ...`, `chore(deps): ...`).
+
+---
+
+## 6. Git Workflow (Enterprise Hard Rule)
+
+This rule applies to **everyone**, including maintainers and admins. No exceptions.
+
+1. **Never push directly to `main`**. `main` is protected and deployable at all times.
+2. **All work happens on a feature branch** created from `main`:
+   - `git checkout -b <type>/<short-description> main`
+   - Branch naming: `feat/...`, `fix/...`, `docs/...`, `chore/...`
+3. **Open a Pull Request** against `main` before any change is merged.
+4. **PR must be green before merge**: CI (Python matrix tests across 3.11/3.12/3.13 + GHCR build) must pass, and all checklist items in Section 5 must be satisfied.
+5. **Merge only via the PR** (squash or merge commit). Admins and maintainers follow the same process — no self-merging bypassing CI.
+6. **Require at least one approval** from a different contributor/admin for non-trivial changes (backend logic, Dockerfile, CI/CD workflows, security files).
+7. **Keep PRs small and focused**. One logical change per PR; do not bundle unrelated changes.
