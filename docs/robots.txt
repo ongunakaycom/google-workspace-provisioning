@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ongunakaycom.github.io/google-workspace-provisioning/sitemap.xml

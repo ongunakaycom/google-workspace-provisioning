@@ -1,0 +1,19 @@
+# Workspace Provisioning Engine (google-workspace-provisioning)
+
+> Production-grade, declarative, idempotent Joiner-Mover-Leaver (JML) Identity & Access Management (IAM) reconciliation engine for Google Workspace, built for fintech and high-compliance environments.
+
+## Core Architecture & Guarantees
+- **Pure Plan/Apply Separation**: `build_plan()` computes a deterministic action diff from HR CSV + Directory Snapshot + Policy Config with zero side effects. Dry-run is default; state mutation requires `--apply`.
+- **Zero External Dependencies**: Python 3.11+ standard library only (`unittest` suite with 26 offline tests).
+- **Defensible Compliance Controls**:
+  - Fail-fast Organizational Unit (OU) allowlist (halts with exit code `2` on invalid OUs).
+  - Suspension-first offboarding to eliminate unauthorized access windows.
+  - Zero automatic license reclamation on leavers to preserve Google Drive ownership and Vault legal holds.
+  - Exponential backoff on HTTP `429` (`Retry-After` aware) and immediate fail on `4xx`.
+- **Hardened Delivery**: Non-root Docker image (`python:3.13-slim`) published to `ghcr.io/ongunakaycom/google-workspace-provisioning:latest`.
+
+## Canonical Links
+- Documentation: https://ongunakaycom.github.io/google-workspace-provisioning/
+- Source Repository: https://github.com/ongunakaycom/google-workspace-provisioning
+- Container Image: ghcr.io/ongunakaycom/google-workspace-provisioning:latest
+- Author: Ongun Akay (Cloud & DevSecOps Engineer — Valladolid, Spain)
