@@ -122,6 +122,23 @@ docker run --rm \
 
 ---
 
+## 📚 Documentation & SEO/GEO
+
+The public site is served from `docs/` at **https://ongunakaycom.github.io/google-workspace-provisioning/** and is kept in sync with this README.
+
+| File | Purpose |
+| :--- | :--- |
+| `docs/index.html` | Interactive dry-run demo + SEO/GEO meta tags (canonical URL, Valladolid `ES-VA` geo tags, Open Graph, Twitter Card, JSON-LD `@graph` with `Person`/`WebPage`/`SoftwareSourceCode`). |
+| `docs/llms.txt` | Generative Engine Optimization manifest for AI crawlers (Perplexity, ChatGPT Search, Claude, Gemini). |
+| `docs/sitemap.xml` | Sitemap for search engine discovery. |
+| `docs/robots.txt` | Crawl permissions pointing to the sitemap. |
+
+**AGENTS.md** at the repository root is the coding-agent contract covering backend invariants (zero external dependencies, pure plan/apply, idempotency, compliance controls), layer boundaries, local verification commands, and the PR checklist. All agents (Cursor, Claude Code, Copilot, Antigravity, Windsurf, Codex) read it automatically.
+
+> **Documentation parity:** When CLI flags, GHCR image tags, Python versions, or architecture guarantees change, update `README.md`, `docs/index.html`, and `docs/llms.txt` in the same commit/PR.
+
+---
+
 ## 🗺 Roadmap
 - [ ] Integration with HashiCorp Vault for dynamic secret injection.
 - [ ] Structured audit logging (JSON) piped directly to Google BigQuery for SIEM ingestion.
