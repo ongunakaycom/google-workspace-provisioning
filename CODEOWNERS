@@ -1,0 +1,32 @@
+# CODEOWNERS for google-workspace-provisioning
+# Each line: <pattern> <owner...>
+# Owners can be GitHub usernames or teams.
+# All data files are owned by Ongun Akay.
+
+# Default owner for everything not explicitly listed below
+* @ongunakaycom
+
+# All data files (fixtures, snapshots, CSVs) — owned by Ongun Akay
+/data/* @ongunakaycom
+
+# Docs (site, SEO/GEO manifests) — owned by Ongun Akay
+/docs/* @ongunakaycom
+
+# Backend core — owned by Ongun Akay
+/provisioner/* @ongunakaycom
+
+# Apps Script alt runtime — owned by Ongun Akay
+/apps_script/* @ongunakaycom
+
+# Tests — owned by Ongun Akay
+/tests/* @ongunakaycom
+
+# CI/CD workflows — owned by Ongun Akay
+/.github/* @ongunakaycom
+
+# Configuration & packaging — owned by Ongun Akay
+/Dockerfile @ongunakaycom
+/.dockerignore @ongunakaycom
+/package.json @ongunakaycom
+/AGENTS.md @ongunakaycom
+/CONTRIBUTING.md @ongunakaycom
