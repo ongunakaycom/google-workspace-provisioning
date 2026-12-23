@@ -1,0 +1,39 @@
+{
+  "name": "google-workspace-provisioning",
+  "version": "1.0.0",
+  "description": "Production-grade, declarative, idempotent Joiner-Mover-Leaver (JML) Identity & Access Management (IAM) reconciliation engine for Google Workspace, built for fintech and high-compliance environments.",
+  "private": true,
+  "author": "Ongun Akay <info@ongunakay.com>",
+  "license": "MIT",
+  "homepage": "https://ongunakaycom.github.io/google-workspace-provisioning/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ongunakaycom/google-workspace-provisioning.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ongunakaycom/google-workspace-provisioning/issues"
+  },
+  "keywords": [
+    "google-workspace",
+    "iam",
+    "jml",
+    "joiner-mover-leaver",
+    "provisioning",
+    "offboarding",
+    "devsecops",
+    "admin-sdk"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "docs:lint": "echo \"docs/ is dependency-free static HTML; no build step required\"",
+    "geo:validate": "node -e \"const fs=require('fs');const d=fs.readFileSync('docs/sitemap.xml','utf8');console.log('sitemap.xml valid:', d.includes('<urlset') && d.includes('</urlset>'))\""
+  },
+  "files": [
+    "docs/",
+    "provisioner/",
+    "apps_script/",
+    "data/"
+  ]
+}
